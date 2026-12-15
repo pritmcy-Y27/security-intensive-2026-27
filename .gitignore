@@ -1,0 +1,28 @@
+# VM images and ISOs — never push these
+*.ova
+*.vdi
+*.vmdk
+*.iso
+*.qcow2
+
+# Packet captures can contain real credentials and real IPs
+*.pcap
+*.pcapng
+
+# Lab artefacts
+*.key
+*.pem
+id_rsa*
+*.kdbx
+*.gpg
+*.ovpn
+/.idea/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
